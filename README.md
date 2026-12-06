@@ -1,3 +1,2 @@
-# Hi, I'm Nicolly Bispo
-
+# Hi, I'm Nicolly Bispo.
 Software Development student at IFPI.
